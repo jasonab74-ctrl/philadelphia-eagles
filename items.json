@@ -1,11 +1,23 @@
 {
   "team": "Philadelphia Eagles",
-  "updated_at": "2026-12-20T22:43:31.614814+00:00",
+  "updated_at": "2026-12-21T01:53:29.313423+00:00",
   "sources": [
     "Bleeding Green Nation",
     "Google News — Eagles"
   ],
   "items": [
+    {
+      "title": "Joe Milton injury update: Eagles QB suffers high ankle sprain",
+      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194418/joe-milton-injury-update-eagles-qb-suffers-high-ankle-sprain",
+      "source": "Bleeding Green Nation",
+      "published": 1797813162
+    },
+    {
+      "title": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkNtWjRoejhTZ2pJSV85NDM2ZDdPSGlkMkFIYTNSNV84TFhQbHRGU01NdGRiNnNBdXZyVWN6dm5mc0c2SFE0VkdBODNfUW93bl9CaVN6OGZ6Zm1hTlZtbVdDeUxBVmdWZ3N1MUdueXdRZkxjMGdsejJhYUdEZXNsLTBKOTVoMTVDUUt6MDIzVVBfUTZlQ01v?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797808740
+    },
     {
       "title": "NFL Week 15 Late Games information and discussion",
       "link": "https://www.bleedinggreennation.com/game-day-threads/194410/nfl-week-15-late-games-information-and-discussion",
@@ -16,6 +28,12 @@
       "title": "NFL insider says Eagles have not made up their mind on Nick Sirianni’s future",
       "link": "https://www.bleedinggreennation.com/news/194409/nfl-insider-says-eagles-have-not-made-up-their-mind-on-nick-siriannis-future",
       "source": "Bleeding Green Nation",
+      "published": 1797794242
+    },
+    {
+      "title": "NFL insider says Eagles have not made up their mind on Nick Sirianni’s future - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZUhXdFpmcDdDMmhYZXh6WXFrMnJrSFMyWDVxVU5DSmZkZENMVkp5R0pOZXY0OENYQ2xXLXZ1SEhQazNrTHY3aGtveWhkVy1pdWJHZ2kxUnRfVGU1dGY0OUd4Q05odWM0SlB4djRaWkhFa0JhVllHVFk2NzJkMUpHNkZjRVRpZnVWMEJiakZhNG5rcTdIOW1UNW1EVm5mVU5PSTVqamhvX3NZVGhTNHBQamlPOFZ4Z1dYbFhMWGZBSklsZw?oc=5",
+      "source": "Google News — Eagles",
       "published": 1797794242
     },
     {
@@ -73,10 +91,16 @@
       "published": 1797768000
     },
     {
+      "title": "Grey Zabel Makes ‘Game-Changing Play’ In Seahawks’ Win Over Eagles - Seattle Seahawks",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmlZREFEV1hTLVNFMFFWMFpURWF4QXdoWWctU0NaX2pOOVdLOUJmelhOdUhGa1M5TF9YNTJ1MkdMZGlxWnU1MUVESlc4N1lqdHNWNFg4dDJhNzdKTXh2Nmp4eXRyRDgzbEVJWGcyYnJtWmdleHF3Z19OZ3pMU0d4U0lwN2xXR0U1RkpOQUgxV0lNcmxXemRfMQ?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797753455
+    },
+    {
       "title": "Eagles grades by position after quality loss to Seahawks - NBC Sports Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbjFOdG9sTl9IbHhuYTVkUjd1SWpwTnBTSHpOUzhXUThKbG5EMXRPeTBJS0RPbHcxTTNJUWRObVBzSWhCYkQ4Q3VTcmpkdzZRS3UwUGd3NTZqUk11VTMyal9sM21ZTHVnM3REVkRBckpKZUZ4a0E0M2Zob2RkOVU1alIwNWVsaVlrZFVQQV9HdmJncHNYWFlIcXN3clNQaTh1MU9xNDNDU0t5WkpQbGpWcXBEZlV6TktrdlFtMU5UZThUeEtL0gHMAUFVX3lxTE8yZ0U0SEhuNXQ2dlFvUXg2ZzU1ZnE5blR3NjZYYjVkZlVKN0tjMEZZdUdhRzhUN051RkxNekhWOGNRN1RQTjF5dGhRN1BKQlJNSkYwamNPT1d1ZWJsMkRDRUtUOXg2Z1NJZUR4UUgzUHI2X0g0QTJsaGxrckNNSE1jY29nVkFndjZtM1QtMHpDRGxjVVNyNjZYRjJKRHJoMkVpU21NOGpDLVRXcC1VeWZuZHNSSTQxWE5ua19GZkdYNGoxTVF1MmczRWV2Mg?oc=5",
       "source": "Google News — Eagles",
-      "published": 1797742209
+      "published": 1797742435
     },
     {
       "title": "Game Recap: Seahawks 25, Eagles 17 - Philadelphia Eagles",
@@ -113,18 +137,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDFPZ0ppcEVYenQ0QWdfMGpfUGVmd3NfeVdoQjdSeU9zazF2MEtWQ1U5cXF6SjhwdTRxbVJxcnJCM2NoTTAtaFVNTFl2cGR5RlpiVnlRODhGSDkwVFNYekREcWN3TW1qSlFGSUJHMmEtUmg4SlRRb2tSOWE2OW43UWJOcXN6Z3RQYWE5dnhEUjJwWHN3ZnRIeDRZdU9NX3p3UTctTWE3Ty02S3h3dWVnclh1ek11a1RXN0RIUQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797731100
-    },
-    {
-      "title": "Bears vs. Bills: Saturday Night Football discussion",
-      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-discussion/194271/bears-vs-bills-saturday-night-football-discussion",
-      "source": "Bleeding Green Nation",
-      "published": 1797730615
-    },
-    {
-      "title": "Eagles-Seahawks final score: Philadelphia eliminated from playoff contention in elegant tank loss",
-      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-scores-results/194225/eagles-vs-seahawks-live-score-updates-highlights-injury-news",
-      "source": "Bleeding Green Nation",
-      "published": 1797729829
     },
     {
       "title": "Seahawks beat Eagles 25-17, maintain position as NFC’s No. 7 seed - NBC Sports",
@@ -205,12 +217,6 @@
       "published": 1797667200
     },
     {
-      "title": "It doesn't look good on paper for Eagles in Saturday matchup with Seahawks - NBC Sports Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaTlTN3gzTVREQmxkUGFiczhrVnc3UnhTR0dpb2ZvR0k5MEpaemt4RFItQkdIT1hoN00zdlFOdUZQMnlBX3hudV9tX1F2UklwVHd1X2pvUVNHSV9ZVlVZTjZGRl9Va29IR3NSOWRTLXR3N25QUG5GRVhXb0ZnU21RTHl1Zno1cWUyMDFiOElrMDZFYmNxZDhhTHh3bTB3VHhIclhnZjh3UDVaWm9JdXFRdVBycWdkWEVhSVZydV94cFJxdzFKMG1QLVBLZHFXTTBvcHJDd1NwODJNSkkyZG5YVVNLZFFycEFkMmFRcFd3Umd2Z1dLS3fSAf4BQVVfeXFMTjJVaFBoMFZuVFJYMUd2b3JESkYycHd4THJvdzV4UzBwM3E2akMxWkVzaUNlWXMyLUxZZ3JNdTc3UTUxVVhDWm9pek51by0yUDI3TWtVNjk5OERzZTN5SDBaWFc5MnlRUE9iT0JuM3hTaEFXOW0teDBWTm9xUi14bHJPcGlYWWRzZXdIcVdyNnQ3MzZvaURORWN5Q1huaWFPWGZnRDdhb1pWRzZOUUNSMXRjQTV6WWx4dFgzRWlBd0VDTXV1NnJSN1BwZWpJdW9MWDlOYzlVSVlmb1RvRmU1ZkJRYmRILWZaZnd5dlFQZ2xLSXRmRnJmM2tvMjN2M2c?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797634729
-    },
-    {
       "title": "Eagles roster news: 3 updates ahead of Seahawks game - Bleeding Green Nation",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0cxNDZhWXdMc0c3ZndwNzNOUGNpc25acVpEWXZTQTNxeVZsVlRjMXcteFJUbS1xUF9wSDZsemNjT0thLUpURWxSTWZXU1E0ZEtaVm1NWHFUc2tYU2tZdjZ6cDhhSGU0c0ticTVpNWl2X1MzOUphOTZsSkdPVkZpQjBqLW1YbVFNejdodHN4OUlvMnh2a1RPN0NFWTFwaV9f?oc=5",
       "source": "Google News — Eagles",
@@ -269,12 +275,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZEt4enlfdVdNck5lWHNvRXQ5dFFWNmNGTzIwWG1zZXBtR3F1NmVWSmF4M3h4c1FjUWhuNmcwRHc5X3BfLUk5aFhiQVZWZXo1NXp2M0V0MllMcDVIVmhqVHJ4eTRobzJmeFYyb1NBLWhxb05vQURIXzJqcTljWG5qTDRqVFRIZ2FBWFQ2cGNkNHBqSjhVMDN3REpxNXp1aTRGdjZzOHVPRGQtR1dvU1V1ZFQ2cUNwTGU2cjkzamJ0dmx3bVBuS2YtbnVIekxJWW5PUVljaNIB3AFBVV95cUxQd0JTT0l2eG9uajhOSW0wbVhxMXFNN2RjZW9uLUtDMFBKeUZ2Tkp1cEp5czFpeHU4UUVRZ2FraWlHNVhXVXlzam5lbW9wcnZod0NsczNsQ3NBMEpOYmxDQXFkcFlBeVd0Q3AtT2hhRnFVUGR2bW5LTW5LQUZlMmlPaGV1WVI1R3ctRGlWQW9ZMlFFeUFDOEx1Q3NLdG5DTE0wYjdQVWhxV0M1aWp6ekRqWFZla2p1azVvTUZzQzFDTFR6dkpPalJSZnVMOUNpVjRTU2EzMDhRQVppbXAy?oc=5",
       "source": "Google News — Eagles",
       "published": 1797528732
-    },
-    {
-      "title": "Eagles News: “Landing in the top five picks would make Howie Roseman and the Eagles the ultimate wild card” - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWUNUYVdvRzQ5UmFuYkphVTFvajB3VXpuMWVBU0FZQUpQcU1yNVdNNUZtN1lKbEprbGNhSVpQVC02ZWQzZ1hRRll6c3pmTWM2SVJBYVJDTjl2NThHMXlEUFQzNUtURkswXzVxdnVOVG01LXR6WGRCN3hZWjBWMVJpY1BGbTI5RnYyelFKSWZPTk1yc19tZGg5OUVPMHpVdWNLZFBvQU9nV0lObktQdUxDMmdIMy1COFYwbmRaY0pQTTMybGkxaFhYeVdsTGplOTRhNWhONWZJeXNOUUIxbkFkNkE3RVNhQUk?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797526287
     },
     {
       "title": "Seahawks To Wear White And College Navy Uniform Combination vs. Philadelphia Eagles - Seattle Seahawks",
@@ -421,12 +421,6 @@
       "published": 1797189569
     },
     {
-      "title": "Indianapolis Colts vs. Philadelphia Eagles | Philadelphia Eagles - Philadelphiaeagles.com - Philadelphia Eagles",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnFDTUFCZzZpUUJ6ajhCam1IRUluX2NSTjAyRXZtMDY0TTFiOFBYQWduSEN2RDlDNGM4amg3TnJMamhoZ3owSHVxSUNaLUNYTDRsc0RsR2pGbEcyUGVpVE96ZGpZQVpzN0RzSlFldUptdlphUEhUZ2RHMEtvYUV0WUxn?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797189260
-    },
-    {
       "title": "Eagles grades by position after shutout loss to Colts - NBC Sports Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0ZpNm8xbGpadEU2dFVGbU0tV25VZ3JoMkZNX3p6Q3FHQzNfMVBQd3RWa2xLQ0M1SzBTV0Yxb0NCWUlzcUMzWDQ3TXlZRWxpYVg0TFphU2pQXzhiSHZmZk9JMmdWVXg5U2pkNXd4eHZDbVZQdkdKcWRKR2s4dFBvRktWRDJlNnVxcnhiR0gtTzdyc01nSUQyZ0QzWWhabDJubnZOUllPZzItMFJsNERiazk0S0tBRlVIQWFYS2UwajfSAcgBQVVfeXFMTmpPQUtDWVlELTBuWV8xY1h2UHppR2hYNlNGWGFCODVYeEpIY0xKQ1lfdkdCandFSkRTTURJemtlSmZuYnFzb1VVWjNlbmJWdWJqeXZya0U5Y2JRdklBRFdPUHNiUS1DN1lGaW9jSExmektFeWVVVVdEVGJZN094ekEzdkFxRkpab2lJQ1A5bEVTQUczdWRxYzV4SUZ0REZrd0dhYy1kQjc1MndfVVllMERPSEFWZ3BmZzhyVDFWQ0pSQkVBYVpkN2k?oc=5",
       "source": "Google News — Eagles",
@@ -463,16 +457,16 @@
       "published": 1797148800
     },
     {
-      "title": "Eagles News: Joe Milton says “if they want me here, I’m here to stay” - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHhRSzFGMVBaX3hCbjRQN3RpSHNwYWl2b002LUU3aUdCYTB6UjRHVWt2dGxFbzFaVlJXdHktMXRpTDgyYlQzaTIydHZEYWt3Z1B4ZldUb1BHSlRFRHU0aVdaRnN6ODBWeHc1R25nSG9NeEdEUnV5TWpIUk52MU5LWXVwSnBQMkppS2wxTkF4RXQ1Z1YtOFo0YWJGd1hMVzE2ZEl1X2dEM3VaRGh3R1dkT2JB?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797082715
-    },
-    {
       "title": "Roob's Observations: How different will Eagles' offensive line look in 2027? - NBC Sports Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3BCSElWbVpkYXZ0NzN3Qzg0VHc5U2lZam43M0NaT09mVUdJUmZnWTFIRkh1dkxTYzNoZm1waUItRE1rSndoanc4SEU2UXUwUWNtbkNKQkdicGgwRGJQVk9NYldSVE1OSzZWSENGUHZuMXBTQlVqTzEyUGVfWERWbEVCNC00LXU2Qk9USmlqakF3SkhaRHlvR1hZQ3dwX0tpV0pqdHNySjc2OGk5Q256UVZLN3l6cWNyeV9ieXBzdnR4eFBXekNPQldLX2gwT0dy0gHYAUFVX3lxTE8wMEZuZWhKVFZfa2M5ZzNQS19vSFJud2tLcnAtUDNHSFFMNWlOclR4WlFtSzBHanBnNUJXVkRmUDVUVDdEcVNYRzFQdGlVSDQwTTVsVWJuSGhCSVUzSHlzNllsQlBXYUhDcmNYbFJzNlZKVGVFcG5Ia2V1TDYwcTVBSnNlMGdiMnc2ek5naEFzUlNRODlLeFJYZi1OV3hvank4YW80RjEyRjhRMENtaDRHbnhodWk3X0ZPdFByQUhLaTRaZUpTMDdWLWlvRzlxck9rM3Q1UWxsSg?oc=5",
       "source": "Google News — Eagles",
       "published": 1797076800
+    },
+    {
+      "title": "Eagles News: Joe Milton says “if they want me here, I’m here to stay” - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHhRSzFGMVBaX3hCbjRQN3RpSHNwYWl2b002LUU3aUdCYTB6UjRHVWt2dGxFbzFaVlJXdHktMXRpTDgyYlQzaTIydHZEYWt3Z1B4ZldUb1BHSlRFRHU0aVdaRnN6ODBWeHc1R25nSG9NeEdEUnV5TWpIUk52MU5LWXVwSnBQMkppS2wxTkF4RXQ1Z1YtOFo0YWJGd1hMVzE2ZEl1X2dEM3VaRGh3R1dkT2JB?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797062400
     },
     {
       "title": "Eagles roster news: 4 updates announced ahead of Colts game - Bleeding Green Nation",
@@ -483,12 +477,6 @@
     {
       "title": "Colts vs. Eagles Injury Report - Philadelphia Eagles",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnBRTHdDRXZ5VkJFTXpUZUw5dVNuMTI3YWQzYWcyV0NNN2RfMFU3NF9hS2U5Y3RNUzZ4NTQzenBMN2tkbTc1cDZJcG1UNlRrMjRSaW5YdmZSM1p6Rk5PMFZZWEZHc2V5NlFnV2dOYVhnc0s3MldmNkxsc2t1LWtrYTZVVHhhdFNObi1pSFpGVVBpMTdVdmZHSTRPVExGanpFVEFYTll1WXl1ZmhVcHVzcUhlMi1XSDd1SjI4blEwSS1EQW1BRGExTkdBZlc?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1796976000
-    },
-    {
-      "title": "Eagles News: NFL insider expects Jalen Hurts to be Philadelphia’s quarterback in 2027 - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSG55UERmM3ctZEVHSDRmV3BDeXIwZEpNNXlDWFhKSmpURjNiVGRIbnFsRm1PZUhuTlAtbTIybTVpWXlnXzY0OWh2SmtlTks2Rk4wMFBpYnYzTkFfZkpPa0lhcHRZbUlzUmN4Rl9Ub0I2SklQcGlaUWhGY3gzZTBvR2dOekp3RjdZcDNMck1mZDdlQ20tLU9rYVUwY0Y0LTZKZVRzNVVnNFllUWt3LWxoWE5GZHlueFU4Ml93NWZaZHlnWWw3Rm5wYkdvWQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1796976000
     },
@@ -515,6 +503,12 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEdQVEZGZUpNRE9ZamVtYWVucTF3STlEYWhLbHhnV3VQZ2V1NVVsRXY4UE01V1ZwT0RiNHYzclc0S2UtYl9NVzU0RGtuNlg4SGtfaXg1ZDZxUk1VTzRtdGpNblRhejlsVlFyYWRSSkhsb3dqNTNTNVptZl9oV2trTXJpbHdnYjdiUW54ZlB1cnV2ZkNZYVEybERHRUJveDdCb2p1V3RtOW5IYktRT3Z3SWgxUG3SAbwBQVVfeXFMUEtUdWtKalBIWlFhelZxeDBnREM2WE0xZXkwSU5pOFFLLXdUU0g5ZWR1dGZ3YlV2dENibjJkMU43NDBVTzZPZUlpemp2YlZSSkdZbnhVYjA0VjJvejdvUkNFLTRzSldXekNZbDFHVlkxeG1nMnc2a0kyYXFiR1E0UEV0MThBWmVCM2pEMkNYS2VmWTc1X3BCd2dKekQtZ0RKWDFZRGMyMzU5czVWVmhLRjdwRWlyT3FlUXpranE?oc=5",
       "source": "Google News — Eagles",
       "published": 1796803200
+    },
+    {
+      "title": "In Roob Stats: Some Jalen Carter, some Saquon and lots of ‘Are you kidding me?' - NBC Sports Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVh6akNQZzNYeFJPNkJUNWowejNBSElLVnVBQWUxWmhZV0J0LUhaOHlNX2p5TDJVaWtMUkhFZzBzZU1YOUNWdHZ3NnZnbDctNDFNS1B0aFVrWk1SeG10cmhJbnh0eFBEaGJKaUdfc3VOM082Qmd6Y3F6RjgzSmtTU0pEZGEyTGxEZEVTRERxMlJicFRwdV9WUGQ5ZnQtVXhwdU41VTNxeHpIS1RJMUVla1BEdFBza3Jvdk9wc2htUjE5OUtYQkN4RtIB0AFBVV95cUxOaEoxdEUzWDNSMkVSQTZDdGdEb3h5YkVwd0pYWkhGZ0RzM2lSQzZkNjdYcVB4cXRaNXkxZmcwRUxBRDVUY0RMVmFsQ2RlSjRDV1JIWW5GS0FkTGdDU2NZZ1F0b2JheHJHeXJkdzhqdnRvUmE4V3NrQ0NhOUk2cWRqdjQ1eU1sVFNSY3RtbG80NTNxb1pLNDloYmhLSWV2WUVLdXhJLUFNUzBvX0FhbUlpUmlHZ015Tzd5Sng1Rk9VY1RGVjUzMXpIU3YzWUhITnNG?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1796716800
     },
     {
       "title": "What's next for Eagles after crushing loss to Cardinals? - NBC Sports Philadelphia",
