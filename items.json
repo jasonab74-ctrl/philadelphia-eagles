@@ -1,11 +1,23 @@
 {
   "team": "Philadelphia Eagles",
-  "updated_at": "2026-12-22T01:13:03.082425+00:00",
+  "updated_at": "2026-12-22T07:49:33.609635+00:00",
   "sources": [
     "Bleeding Green Nation",
     "Google News — Eagles"
   ],
   "items": [
+    {
+      "title": "Eagles issue estimated injury report ahead of Texans game",
+      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194569/eagles-issue-estimated-injury-report-ahead-of-texans-game",
+      "source": "Bleeding Green Nation",
+      "published": 1797904347
+    },
+    {
+      "title": "Eagles RB Saquon Barkley, DT Jalen Carter estimated as non-participants Monday - NBC Sports",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXh6blFfX3BxRVpfWW9wV2tQcUM1bG14RmZodjNaWTBBUjhTRjdIUHFNQTVQLVY3VHBidXl6eHJLcElmWmliaE1VRloxS3NqX18zb0ZtNVgyNjduQmFQaU51UDhTTUZkdXc4UTAxODhoV3ppQk1MNjVXUFFQdEdKZ05vT19NSXQ5ak1KLW5WZ0c1NmVUdExUR2UzaW85UmsxeDU1bVNvcWtEaWJHTGlsUmZnUTBHRFRWckc3LXJGNGR0ZnFGNlRnUzBLV2tfRkR3elFPNWdn?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797899194
+    },
     {
       "title": "Eagles-Seahawks Film Review: Much more impressed with Joe Milton and players than the coaching staff",
       "link": "https://www.bleedinggreennation.com/philadelphia-eagles-analysis/194539/eagles-seahawks-film-review-much-more-impressed-with-joe-milton-and-players-than-the-coaching-staff",
@@ -17,6 +29,12 @@
       "link": "https://www.bleedinggreennation.com/news/194620/eagles-activate-uar-bernard-to-the-practice-squad",
       "source": "Bleeding Green Nation",
       "published": 1797892829
+    },
+    {
+      "title": "Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVlloeGtjS2Q4aE1iaXY3V0VMWWl2TGJ3eHJ3RE9JaF9IR193RUUtd0puWEVieVk1WDJxMnJSVTNmTVJvQlhuOGRZNlpOaFEzcXRkeGVIV2Q5NTVXQWZZQ1NuZmZ5QXR1eWpqeXBBalVQVVBNanN1Um5FbTMwdjZ0QXQyRkJ3bmVwTEMxcHNjSHo2MDVsaTQ0dVZSZi0xVlZXZlkzLW5ZN0dXU3ly?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797891171
     },
     {
       "title": "Eagles-Seahawks snap counts: Eli Stowers shows promise with increased playing time",
@@ -61,22 +79,16 @@
       "published": 1797871084
     },
     {
-      "title": "Eagles Get Positive News After Suffering Playoff Elimination in Week 15 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEpsd3d5eE5PbDRCSWFma282bmRxVG9oRjJYdDhLVi05ZG1uVFN6bW55Z1ZzcFZSNU8yYVU0Vk1pN2ZoRHgzb29oLW9FeEF6eGEya3lKMlhSRWd4UGExLWZsSW80S2h6NXpkaHV6VG01c2FSWVFMZkctdGFWaU1qY0pST1hLM2lGYl9BOHJtWE9TS0RHd1E?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797868853
-    },
-    {
       "title": "The Eagles have to start Cole Payton the rest of the way",
       "link": "https://www.bleedinggreennation.com/news/194458/the-eagles-have-to-start-cole-payton-to-rest-of-the-way",
       "source": "Bleeding Green Nation",
       "published": 1797865954
     },
     {
-      "title": "Eagles 2027 first-round pick tracker",
-      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-draft/190491/eagles-2027-first-round-pick-tracker",
-      "source": "Bleeding Green Nation",
-      "published": 1797865610
+      "title": "The Eagles have to start Cole Payton the rest of the way - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0VsT0MxVVJ5c3QtOGhJaURJakVoeEhTSVNOMGV0NERmdzVpR2dFWXF2UUl2Zm5GNHB5c3JsWkstX2tuTzZtYml1VzQ2QnM0OU9XX2FjWEYweXZjV1lydGJjMTNaLU1YNDN2VmMzRkZiNU90MXBMSE9RN2JLM3d4a1BJb1ducHpHWTlISjNfbUdBM0x4U090aFBINmtwNDZQSDVtQ25B?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797865954
     },
     {
       "title": "Updating Eagles' 2027 draft pick after loss to Seahawks - NBC Sports Philadelphia",
@@ -133,7 +145,7 @@
       "published": 1797761335
     },
     {
-      "title": "Grey Zabel Makes ‘Game-Changing Play’ In Seahawks’ Win Over Eagles - Seattle Seahawks",
+      "title": "Grey Zabel Makes ‘Game-Changing Play’ In Seahawks’ Win Over Eagles - Seahawks.com",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmlZREFEV1hTLVNFMFFWMFpURWF4QXdoWWctU0NaX2pOOVdLOUJmelhOdUhGa1M5TF9YNTJ1MkdMZGlxWnU1MUVESlc4N1lqdHNWNFg4dDJhNzdKTXh2Nmp4eXRyRDgzbEVJWGcyYnJtWmdleHF3Z19OZ3pMU0d4U0lwN2xXR0U1RkpOQUgxV0lNcmxXemRfMQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797753455
@@ -163,7 +175,7 @@
       "published": 1797736635
     },
     {
-      "title": "Rapid Reactions: Seahawks Mount Second-Half Comeback In 25-17 Win Over Eagles - Seattle Seahawks",
+      "title": "Rapid Reactions: Seahawks Mount Second-Half Comeback In 25-17 Win Over Eagles - Seahawks.com",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUlsdGp0dXRIX1RXdTQ0M2FnY2hvMFNleEZMRHMyS0pGQS13YUJkZjJIQmZBWlRLTEl3MkdieWh6VHI0WWJFVDJoZnJueUxfZGhqdmR3SUdBR0gwdzEzUUdUZ1N0UURkdnc4blQ4QUxNWVVwQ0xIallQaWVSRzVJUUVOMUkybXRXa1VGYzdZVzNFXzVRRHNTWVJLOW1qLVNJOFFucmkzUHExUQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797736035
@@ -179,12 +191,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDFPZ0ppcEVYenQ0QWdfMGpfUGVmd3NfeVdoQjdSeU9zazF2MEtWQ1U5cXF6SjhwdTRxbVJxcnJCM2NoTTAtaFVNTFl2cGR5RlpiVnlRODhGSDkwVFNYekREcWN3TW1qSlFGSUJHMmEtUmg4SlRRb2tSOWE2OW43UWJOcXN6Z3RQYWE5dnhEUjJwWHN3ZnRIeDRZdU9NX3p3UTctTWE3Ty02S3h3dWVnclh1ek11a1RXN0RIUQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797731100
-    },
-    {
-      "title": "Seahawks beat Eagles 25-17, maintain position as NFC’s No. 7 seed - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXA4STZRQ1BwcUUtYU1LUi1CS005dFFEblAzMGF0bnhYdjdEYUdWRi1kZURfWENwU09sbzQ3TllmOWRsYS1UM1VST3VEVm51VFgtQTJNOGxyakQ2d3JqZ1ZzalFFc21PRnRFbEQ5VHpFNmIzak1URUJiY0VUY2FXNFFaN2hwRHc3elJiUXdac3I3N0hBODRFTHZJeV9WYkVtb3hsakpQcTJHWVdmR3hmZzNwS3F6RWk4bEVfc3RSdXIxZw?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797728594
     },
     {
       "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III’s big day - The Athletic - The New York Times",
@@ -235,12 +241,6 @@
       "published": 1797716880
     },
     {
-      "title": "Seattle Seahawks vs. Philadelphia Eagles: How to watch the Saturday NFL game, plus TV channel and streaming info - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRE9tY3JjT0xLNGN3aXBqVmh1R3hsX1JpUHc0cmJBR2ZEaEItRmxtSlFuekhNRTd2WlB6a01QTWdfalBoTkEyS1FnbjgzY3dRT0ExTlNGcjFidTVzU0t0XzVBRFlzbHRBMzg4bmkyQVNzcG9DOVdJOHd0UHpkYjc0ZEF6d044dXlNSF9MemFXNzZ3emNXVjItYkp1WFU2QlA5V0tja2FUUUlaTTV4VVRzLXJaYldnTDRfTDdPcENQY05KUXRhMm9qNUNHOWFYcnVJWE1PeHpQY0N2aGtRQVo1cVRnNGwyTmhxRWJnR2ktSlFsdEU?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797714900
-    },
-    {
       "title": "Week 15 Saturday inactives: Seahawks-Eagles; Bears-Bills - NFL.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlhkckdfcGM2TkRrcGd3YUktcFc2NWQ1R3B0M1UyUU9tWTB5UUxEX0ZBa1VXQld4b2dqa09QRG1MWk9YT3lJZE1iVWhpbUwxYWxRRDRqWGxvT29Qbms3MGZpMFN2TVB1ZXViWFJIMFFfbkJJaGFneVdITkx5eVdZUFFfcHhkdw?oc=5",
       "source": "Google News — Eagles",
@@ -271,20 +271,8 @@
       "published": 1797687420
     },
     {
-      "title": "Eagles vs. Seahawks Prediction, Odds, Pick For NFL Week 15 - FOX Sports",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2Y1SDdZZ2pXcjZZVUgyUDl1dmhENE9Ra3RMTmFlS285V2hZNmo5MDZaNkF1ODZzVnlCM21yR0lhRFNwRmwxcTdOekNIQ2lnaDJhRzFJT1g4T091UTBqamZOZnlrUHpUVnQ2bU9Tclo4Ymp3Qms2VTdlSEtwT3JMUlBUZ3VqbXpCbE9qMkYxbXg3cUnSAZMBQVVfeXFMTVF3dnVPakZ0TTNiTzczd010WEZpRFNlVUFlX0t6Mk41M25QYmdZbWE1TmYyaW4zQ2NrajVDTE1YWVVuMXp0M0g2RWtLRlhtTlJGOWwzZVB3MEJrZjAtbHhkZ3l2allOdllFMkZXVEplcjlFQnZ3T2JmQ0daaEY3ZVU0Q3I0RVNVbk02WG9Ybnduaktj?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797674423
-    },
-    {
-      "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19 - Seattle Seahawks",
+      "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19 - Seahawks.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQzhxV0RqMjVNc3pYdVVwYlUxUmw5Ym0yX1YwaDJJalBpYm9leUt5ZGdndVMza1hOVFVibG54SFhUaURaakdZNl9naWNkdjV1Vl9mVWt5OHBzMUtFSlpRNWZsa3pZS21mQWpuUDR1YkZ1anoyejVTSjNVcUVlZjIxdEdUS0NrNnhnT19laE5kRWZjRG5LeVA1UENGSEs5ZDFLclFNUG5wMWRCT1BUUF85NGNqNG8?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797667200
-    },
-    {
-      "title": "Eagles 24-20 Titans (Sep 20, 2026) Final Score - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wb3Z2Qy1uUUI0WnJvdG9JTmJWaGxCVDJ4Z19kd1p4WjFvYU8wZDcwSDhlNWs4WlE0NEJsamplTTA5bGJ6TWVsQVd5TUllV2JIaUdGNXE5S3BjalFjbU1QTnM4bURoR21idlFkcTlCdw?oc=5",
       "source": "Google News — Eagles",
       "published": 1797667200
     },
@@ -313,7 +301,7 @@
       "published": 1797595200
     },
     {
-      "title": "Seahawks Picks And Predictions For Week 15 vs. Philadelphia Eagles - Seattle Seahawks",
+      "title": "Seahawks Picks And Predictions For Week 15 vs. Philadelphia Eagles - Seahawks.com",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjhqT0E4VWFwX1V3djEtZHpsaTJOVUFxMlU4Tk9tQlpJeHVXQml5V0plQ2cyZUtreWpWZTVfb1FiX1RVcm1XUXdCZ0RiMHBYSlBBdm53ZzI0eWVTZVZYWHEtenZWVm9YVjg4VGE1b0QxYmtkNlVjRnNGdmluRmx4dkc2OTY4VVI0OEczZTE4LWphUXZnS0pXY2JKNERsTWtp?oc=5",
       "source": "Google News — Eagles",
       "published": 1797589747
@@ -409,6 +397,12 @@
       "published": 1797282316
     },
     {
+      "title": "Eagles chief medical officer Arsh Dhanota has taken leave from the team amid the Jalen Hurts blood clot matter - Inquirer.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUXlnR1BLdTR6UXd3QS1WOGE1M0REaENUZi1kYmZIdUZhWlI5S0tTa1ZLYVVtUF80NjAzWlJXRFBZSE93YkgzUlVrdW1ITHRuczR0aUx6d0NvdU5KQjRtS3F6VU1vU3NaUUQ1NHY5ZTVRWkdJcVhNWFZoTF9hLXVNMHhSMURLN3UtLTMxRnU5VjZUbENoUUFGQklBYy0?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797278406
+    },
+    {
       "title": "Eagles News: “It’s fair to wonder about Nick Sirianni’s future” - Bleeding Green Nation",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlZCdGNIZDFiMkZDRWVrSFFPcFhHQnNEQmQ4cWxzaUNJY2o1MzdlaFRITXN1cHVuT2RYTHBmSDJINjhmRjRjOWdjb0JqTmRWVHhKclktdzFZdHI1VThadUtVOXlPU3BFejdnOG5ocEc5SEt1QUdfbndrUEdfZ0lsZHdadWkxWkxncXY0VHBWel9Ydy1VYUZwUktEOXN2dHppeUZnRXVIbFVqUQ?oc=5",
       "source": "Google News — Eagles",
@@ -421,10 +415,22 @@
       "published": 1797251223
     },
     {
+      "title": "DeVonta Smith reacts after Eagles ‘embarrassing' shutout loss - NBC Sports Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOG5JTlduU2xxUVFLQ1VrU2tJYVhXOTh4WWI5anJfbGxzNWg2TFE0ZDg0SWxGYXZDUjROSTkwcEl4RHAzaGdMOUdQMWFXT0U5bE4tUVlWeUxodkdYZVM3aWl0M0hIQi1vbjZLY05WbGhMRzNBa2xmUVJ3Rnh4bk9XaWZ4cXd0Ny16S3phUGR2ZEtOT3dINFJkZHEtNUM4UWwyY01uaDJFWENLZjdsVndYM3F0WjBKdG8wdnFkY1Zpc1FtM1MtbEpTY9IB0AFBVV95cUxNalFpMWZhVzNmOG9TTjMwal80TnNRUWtUcmhCcmVTUG9IOGRndlBlNFQweXJ2akk5dzllUnRFeU1mcHc2LUdOQ0RodGY2SGRMU0UtNm5kT0J2ejM2UlhTRlhRYzh0OGVhSVZJNlE5VmpUUzhGLVAxQW8tOTZsSXF0a3NMZVhJLUlZOFdBVThsS0VKeVlxdV82SmtfaWdBN0NHQWdYQ3N5TEZUN2dMdWdTUTNTVTJNUkxYMEgyY1V4ZV83NVhxS1JPX0d0M3BRSUFV?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797249600
+    },
+    {
       "title": "Eagles players still back Nick Sirianni — will that be enough? - NBC Sports Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEN2SnVQN1hlZk1tVFNWYy0zcTVVVk85SG5IektPeVprZmc1Qk1ySFFOU0ItU2tCSU9JMlpfaWRUYkhUaEhfS0I4eWgtSVdURkxJWHJHSmdQVmU2VDlRTHdpNVRzMmdIV3NPckFNZDJRQjJURk04d0NzS25ZYnpKNFdCUWNfOWtDWGhpMGlXdVo5d0JfeW5VLWFubTNxbjBDX0t6ZXBMbmtXTGI5VW82U0pNa1lmWDk2MGhDX3VvLXZYck84b0xLM25UQ19NNXEy0gHYAUFVX3lxTE9tNHpadlVOMkJUUi1fcE1oWTdhcWo0Sng3UVlxdUpYaHB0eTVvM0IwMjVvYnctQTlRSW9FMlNPaW5Kcm8tRkxLWkdsRG5wLVRaU1hia1JzQzFvWlBsOUxRVkY5UTh5ZnIyWF91SVBEWGNuQ2pTN3lTS0w5SENpX1JBaEU2Z1lZdFc4R255WWFveWxqdHFMc1lzY2ZBbWtRb18zTUhZN05takI1REhCVXloRV9CbGVtTTdsbWJpUEJSWjJ6eWdHY2RMZ1RrSUMyZVZQUXRxOHREdw?oc=5",
       "source": "Google News — Eagles",
       "published": 1797249600
+    },
+    {
+      "title": "3-round Eagles mock draft finally addresses every problem up front - Inside the Iggles",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFBwenJydHh6N2Q3U3gwWnhNeTN1ckpiejBmVWZUYVVZSDcxU2hDSUVYZUtZNVQyZlpfT3ZjQ2U1cHhkQXRrTjIwM05FYTMtUnlmem1fdjdId1FnZ2xvbEEzV2pLQWpUMktGYWROX0NSQ3k5SmN3bE9Gd1FCRWlnN245MVVRc2hYS01UdXZWWWdMU0VQaEFsWkFB?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797246003
     },
     {
       "title": "10 Eagles head coaching candidates if Nick Sirianni is fired - PennLive.com",
@@ -457,14 +463,14 @@
       "published": 1797148800
     },
     {
-      "title": "How to Watch Colts vs. Eagles: TV Channel, Live Stream, Time - FOX Sports",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3NPNDhvWXZZZ3hxTTZDQUpfZ1hyOFhHNGx5T2tVd3E0V0JWOUxsNUpaZWQxMVAyRUdlYkk2NFB2ZmdjcDYyRmp6dWdZd2plSHZod3lkMTY5aFFaOV9NQUg5TFExVHYwYm5PUS1RY0hVaTJuQW9sblVoUUJjTHVhRWNuamtXVngxbXBrM2tWNVAyZXlsVWlDMi0yVF9hcjgwd25rU2tFNkdyQQ?oc=5",
+      "title": "Eagles vs. Colts: The good, the bad, and the ugly - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVBGNzViaEU2eU1WY1EyOVUtWXZoVVRFWEF6WmtCTXBUX0g4cmZ0VUJ5ajdNVkktbVhpSmZ1d3lQMFFiSTZKWWpPdXNPWGxIZGJHVGdOb0xBMUs2dTNZSlN2LWpKZ1YzMUJ6SDZKMklTUHpETnczTzVtYTlKNnc5c2szY0QyMlNKN3AwY1BKRUJna3lCMHFoZHUyRU5vLWx0UXVWR2dkZlhQbUZYZmtocE0xTllURVl3?oc=5",
       "source": "Google News — Eagles",
       "published": 1797148800
     },
     {
-      "title": "Eagles vs. Colts: The good, the bad, and the ugly - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVBGNzViaEU2eU1WY1EyOVUtWXZoVVRFWEF6WmtCTXBUX0g4cmZ0VUJ5ajdNVkktbVhpSmZ1d3lQMFFiSTZKWWpPdXNPWGxIZGJHVGdOb0xBMUs2dTNZSlN2LWpKZ1YzMUJ6SDZKMklTUHpETnczTzVtYTlKNnc5c2szY0QyMlNKN3AwY1BKRUJna3lCMHFoZHUyRU5vLWx0UXVWR2dkZlhQbUZYZmtocE0xTllURVl3?oc=5",
+      "title": "How to Watch Colts vs. Eagles: TV Channel, Live Stream, Time - FOX Sports",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3NPNDhvWXZZZ3hxTTZDQUpfZ1hyOFhHNGx5T2tVd3E0V0JWOUxsNUpaZWQxMVAyRUdlYkk2NFB2ZmdjcDYyRmp6dWdZd2plSHZod3lkMTY5aFFaOV9NQUg5TFExVHYwYm5PUS1RY0hVaTJuQW9sblVoUUJjTHVhRWNuamtXVngxbXBrM2tWNVAyZXlsVWlDMi0yVF9hcjgwd25rU2tFNkdyQQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797148800
     },
@@ -475,26 +481,20 @@
       "published": 1797148800
     },
     {
-      "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RTXJia0Z5WWYzNjVHQUNKLWRFeGVPeDUydXpNT1Bub0FPdFBZeWZWZzIxZzZRQlRRSVlSNkNjTDlpdUNuMktSeGp5VjVjOEIwSE80Q1h4MzgzV0E?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797148800
-    },
-    {
       "title": "Anthony Richardson Sr. shines as Colts bludgeon Eagles in shutout victory - Colts.com",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcU5DUllzTG04UjZFSEtNSjh6eGZTZlJuMTVHaG1zcmR1RTBNcUxUNzBvNk9lVjJxRE9vc3NYTzJ3dEF2UmEyaHFvQTYwQ2I5SE1RWlRsUy1ycjROWGk1NHY1M04yd1h3dDNfdmxRbHVtRENHV1VSbGdwRkNNZ0gxSWNRbUI1WEVybjhlNzhJdHJvUWlRNnB3ZmZENERNODNY?oc=5",
       "source": "Google News — Eagles",
       "published": 1797148800
     },
     {
-      "title": "10 Eagles things I think I think following humiliating shutout loss to Colts - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYUw1bS1CM2lVS3FManVLTWE3TXdnYXVVT2FVM2JudFJtMVlsY1pzZTNXelluWnI0OHFic1RwcHk2MTlhamVzdjV4YjlFcHBvdHdLVGdQQzBJaTZMa0lPcTdpTWxKcGdmS0NDVnNMTGhHNmRXRzlRX3MtelVyVWdYN1FIR1AwOHc4d3JNNVRqTEhVNnRsamxkNTAwYld0X3dYbFhOdmE0d3RoY3VBbUo2bVdYeGNWYThYRUo4aFFtemNaUQ?oc=5",
+      "title": "Eagles players express support for Nick Sirianni - NBC Sports",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVBJc3ZJTDR6N1FkWE9Yd19aZ211clc0eHZ4WmozeFlEVzJwWENHMERoeHZsRjhTUmp4Z3FGZDRZekdYdDUzd1VUNWdrOXRwX0JsQ0hlSjYxNTYzNUhmazdYT3kxeVdZMjVnc2lRdDZZSDNBTGlyaTkyaDgtOWEteGg4SXhkYjNUQ01pa1k1Q0lWVDlHT1lpbFZOdDlYWHFnVXUxNnFjOXRYblJGZXlR?oc=5",
       "source": "Google News — Eagles",
       "published": 1797148800
     },
     {
-      "title": "Eagles players express support for Nick Sirianni - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVBJc3ZJTDR6N1FkWE9Yd19aZ211clc0eHZ4WmozeFlEVzJwWENHMERoeHZsRjhTUmp4Z3FGZDRZekdYdDUzd1VUNWdrOXRwX0JsQ0hlSjYxNTYzNUhmazdYT3kxeVdZMjVnc2lRdDZZSDNBTGlyaTkyaDgtOWEteGg4SXhkYjNUQ01pa1k1Q0lWVDlHT1lpbFZOdDlYWHFnVXUxNnFjOXRYblJGZXlR?oc=5",
+      "title": "10 Eagles things I think I think following humiliating shutout loss to Colts - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYUw1bS1CM2lVS3FManVLTWE3TXdnYXVVT2FVM2JudFJtMVlsY1pzZTNXelluWnI0OHFic1RwcHk2MTlhamVzdjV4YjlFcHBvdHdLVGdQQzBJaTZMa0lPcTdpTWxKcGdmS0NDVnNMTGhHNmRXRzlRX3MtelVyVWdYN1FIR1AwOHc4d3JNNVRqTEhVNnRsamxkNTAwYld0X3dYbFhOdmE0d3RoY3VBbUo2bVdYeGNWYThYRUo4aFFtemNaUQ?oc=5",
       "source": "Google News — Eagles",
       "published": 1797148800
     },
