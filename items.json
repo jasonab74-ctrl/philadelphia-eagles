@@ -1,15 +1,27 @@
 {
   "team": "Philadelphia Eagles",
-  "updated_at": "2026-12-30T00:14:15.939252+00:00",
+  "updated_at": "2026-12-30T07:00:57.628462+00:00",
   "sources": [
     "Bleeding Green Nation",
     "Google News — Eagles"
   ],
   "items": [
     {
+      "title": "Eagles sign former UFL MVP amid uncertainty at quarterback position - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPak12eU9FNGNNdTBuV04zTVBjNWlYa0tDY1BoNFpBVGcwYmZkS3F3dEhaLU9NeUwtOXliT2ltZlYwNjFPakJ2ZUI5WHJDWTVGWW9wZU1TbVdDb29HbTdzQXhoalNRcFMweFlyaTR2TjBKMFp2WnRlUk1VMGRaQ3ozWEt5YXBuQQ?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1798591800
+    },
+    {
       "title": "What does the J.J. McCarthy injury mean for the Eagles?",
       "link": "https://www.bleedinggreennation.com/news/195605/what-does-the-j-j-mccarthy-injury-mean-for-the-eagles",
       "source": "Bleeding Green Nation",
+      "published": 1798585432
+    },
+    {
+      "title": "What does the J.J. McCarthy injury mean for the Eagles? - Bleeding Green Nation",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVFQTGZUbkl5cmVLYzJRT0dzTDY1YlJacldQbnk2ekV5THh6TU1ISjhCV2NYRlZSU3dyZzloZkdhQjBQTlNuS2pabTh5eGYtNDZTcndOQkQ4Sy1XbGM2cHhiVHNwSXZIcTR4QkJZUlZiS0piV09MMENRR2wwX2xWSXlZR2lGcGx2bWdOTjJtbFU5cVJDMUJ4Y1QwbUIyQTFCbFVJ?oc=5",
+      "source": "Google News — Eagles",
       "published": 1798585432
     },
     {
@@ -115,12 +127,6 @@
       "published": 1798480437
     },
     {
-      "title": "Eagles vs. 49ers odds: Opening lines for Week 17 matchup",
-      "link": "https://www.bleedinggreennation.com/philadelphia-eagles-odds/195079/eagles-vs-49ers-odds-week-17-opening-lines-point-spread-total",
-      "source": "Bleeding Green Nation",
-      "published": 1798476845
-    },
-    {
       "title": "Jeremiah Trotter Jr. injury: Eagles linebacker reportedly tears ACL - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDJXSnJVMk5yWDA1VGlWVkRub21GLTRTdU93UHhMOEhnQ3pNZmNhbzB1aS1xd000RUstOGUzRUcwUjFVTmE0bW9jSWM0czRoYnNDVUo4ckV1OTd3VGVIZXBEN3NkeXF1b2RhNjFQRXhDdkhKR0lnZTJuQ1FaM3MtMkJTckFuZVZVekloOHVFdw?oc=5",
       "source": "Google News — Eagles",
@@ -133,22 +139,16 @@
       "published": 1798475700
     },
     {
-      "title": "Eagles' Jalen Hurts Has Just $22 Million Guaranteed Due to Him in 2027 - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ29meFFneDhOMnpobXB2VGxHU2FlUWt0bkdySGJSSzAxY1pHQkJiRmx0UVhJUGxnRDlrZ056TjMxY0Rja1VJVGt4cUxSejIxWDZYakhuem16enJQOFJwVWlGa0k3Skduc2dIUmt3THJhVGNweERGTzF6RlBiWl9UOXM2WktXQQ?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1798473512
-    },
-    {
-      "title": "NFL Draft order: Eagles in position for a top 5 pick - Bleeding Green Nation",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGVBaGtBbXdDZDhORG1yTE4wN3BORmlKb01BS0VmQWstRHNPYTJOMjB2dldlelNUeENXS0EzQXp2U3VjN3d0WWRXdmtEQlJoNEJfUkhRWlpna2Z5eHlldE1RZFROdE84bng0dWlUb1MzYmEzTWR6SHFSVzlhckplcmhjcmpBTE5IeTc1YmsxZEhQXzhEUUZZaUY2QVhxQmhkN2FabXBvNzJ3OW5qOHE0V080SWw4ZUlEUVhDcA?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1798471763
-    },
-    {
       "title": "Eagles move into top 5 of 2027 NFL draft order after Week 16 results - Centre Daily Times",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU5lX3lKeUlESzdONVNkdU1VekFlOFlxc3NHU1dscmNuYTdPWEZuRnJ2bFUyMktRYU9ydUFCdWRLLTdsSzF0S1ZuakxnV3VQWlpHeUN5b1NXamw0SHB4WEQyeURxeUU?oc=5",
       "source": "Google News — Eagles",
       "published": 1798411500
+    },
+    {
+      "title": "Nick Sirianni reportedly tried to apologize to Zach Ertz after Eagles TE went untargeted at home with record in sight - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOM284TXdkNEZxWlJweHctUVFGQ0ozcnhLM0lWRjFVVk81RVZQNUUwRUNvNlpDV0Q5SHdtODZBY3NjVC1zNHduMnVOVTRBNmNBZTFiN3FjQU5pNXlnai10VlFnVVZNczU4Si1sUmNUVE9GR290UjM4SGJkV185M1dQVFR3aHRkdWlHdXBua2RaTjRiYnYtakZpU3BWdHFmOWtvYUUtZF9oUnVSS2x0R24ycWVXQ0l1cW9US1FOaUs3aWlENjBHWWJHR09WWEFfOEhISFhPWXROOUtmeWVxb3BHOHZkbUxzbUxBbFp5UXVucUFqNVBWbURhZXFHZzJDdlhsTnpSV0RMckhDOGdHR3BiMw?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1798403188
     },
     {
       "title": "3 Recent Eagles Draft Picks Likely Entering Their Final Stretch in Philadelphia - Sports Illustrated",
@@ -238,7 +238,7 @@
       "title": "Whether head coach Nick Sirianni deserves to be fired from Eagles is a different question than whether he will be - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLVY1TC1LdmJ3em5TUUxIaGxqNXFRLUNjLXFzN1M3V1BaU1E1cnRJcU55TENKWG9vYzFidDRDRVFCVGp0UU1XRmlqWFZ3Q0ZWZUtmbUlRaVF1TVhzOFRKbmkzczZiSkNvX1RaZDBSVG0zZ0Y3aEFDWUQxTjFja09HQ2hXc2gwUjd0cWtoZkxlQ2tiWXRYbVNhSndFaDRsTUs0WmJwZi1tVHNnb2ZYLWNXSTlVNVRyeGIxZXU2YndMVUdpZzg0TnYwRzhMLXZyazg2NFpnNjlPN3dDcUN5RjZUU2dVZTlMcWFkdml0TDcyck9FWXBSYXpTTQ?oc=5",
       "source": "Google News — Eagles",
-      "published": 1798175115
+      "published": 1798175100
     },
     {
       "title": "Winners, losers as Texans outlast Eagles 17-13 on Christmas Eve - NBC10 Philadelphia",
@@ -265,6 +265,12 @@
       "published": 1798173000
     },
     {
+      "title": "Texans-Eagles on 'Thursday Night Football': What We Learned from Houston's 17-13 win - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekQwbVpUOTJXZlJoZmZvTy0taDdRaEI1bGZnbGFHRUQ4TDVnVDRnVmxJMW1tb1JCS21iZ1hweXc1ekpMNXAzdmVvd1Q3QUswRUF6T3kzN3cxNUhRZG5pWkdUcTczcG1wczR3Sy1CdVdwNG56TWM3TVVJc1NuejF3cE5DMi1uTXFaYnoxVU5ZelgxR0VVLWIxWWNLajBPWFV6Mk4xVmhHZGI1QQ?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1798172245
+    },
+    {
       "title": "More injuries to the Eagles defense on Christmas Eve - Bleeding Green Nation",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDV5Q1U0bHVIcGM5Z3pvaGtjMDJNNEpjWkZWR3NzdmQ2OHoxVG83ejJYLUl3bVNJRl9QV0o5aFo1YlpjRkJXQ0h4WlZsOFRxWTEtOV9uYjZydHptOFMwUm9LNk9OTFNZeVRfTkNUcmsyd1gwZ1VBeGFOSzV4OF9IQkN6YjlzdGlweWhDVVNLQWM4TVY0b1RoNFIwS1hPLWQydHBvb28zWkxYVDhEd3hlZVc5VnA0TWJGVkZvM3ZmV204UQ?oc=5",
       "source": "Google News — Eagles",
@@ -281,12 +287,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY3NYTlJESXdvTGdzb2ZTNFZqSTN4RlhFTG1hT2VVTkxjUVpGSUNHR05WYllaeFRoejk2dDdvWUZtUll5MTVaTUZQbk81eFk4V0hmR3RseUMyNWRnU0JiZmZDMFRFdTlVdDRfTkliVHM2Wk1NRklzU3NYM0l6OWhJS0JWTmt4TWZMSkE4YUhwaVJNNzhOUk1YbTdRbnFsd1U1T3FBZDJVZVVIcDRzdFJDQURGMVk2N3NWbkxVMnl2cWxfMUVIbTZwUE40TGNUcURyZnlNQlh0SEo4QVJXM3o1eTdoVEJod0lnWXc?oc=5",
       "source": "Google News — Eagles",
       "published": 1798164968
-    },
-    {
-      "title": "Texans-Eagles on 'Thursday Night Football': What We Learned from Houston's 17-13 win - NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekQwbVpUOTJXZlJoZmZvTy0taDdRaEI1bGZnbGFHRUQ4TDVnVDRnVmxJMW1tb1JCS21iZ1hweXc1ekpMNXAzdmVvd1Q3QUswRUF6T3kzN3cxNUhRZG5pWkdUcTczcG1wczR3Sy1CdVdwNG56TWM3TVVJc1NuejF3cE5DMi1uTXFaYnoxVU5ZelgxR0VVLWIxWWNLajBPWFV6Mk4xVmhHZGI1QQ?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1798161420
     },
     {
       "title": "3 Eagles Who Likely Played Their Last Game at Lincoln Financial Field in Week 16 - Sports Illustrated",
@@ -337,12 +337,6 @@
       "published": 1798114011
     },
     {
-      "title": "Roob's Observations: Draft will give Eagles an opportunity they rarely have - NBC Sports Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjU2R1lWS3FGYkNLS2dVa0VGdW81X2t2Rm1qUDBubXFWSkJoWDA1MzUxa3kwUUJwREgzSHlQZW9qbm1sMDQyUWlIdWJXaklCY2JTcEdPb3V1YlRCM19UclF6QkVvVklNTkhybFRwX2l2VUdOTElBeU50VW1OcUEzUnNQTFZFUUV3MzZOVmZ3SFg1OEl0bWhGWE8zdjJKVG0xVlBQOTBYcWxDQWRvdmVBeVEwbUxSR0RnM2ZTdXRvUnhXamdwMUF3YnFUc08ycmhzZEJFWTl5d9IB3wFBVV95cUxQQWVTNjA5cFkyV0kybWc4cVpqYndDaGRObExhQW1aOHV1Tkc0eDF5RWFOcjd3Sl92bXd1c3g3UXduakdOWHZFamxCMVVZU3BDYXZKUmJtTk52bHFXTmVLUlVzRkFsaVBvRGstMmJrQmFpWHFfVGlXc2pIQ1Q3RGplaGpoOXZoN3hjaDRDNFhHcXNMeFZ1eFFoYTlmSWxCaDdqVFdrVll3Y0F2TWhVLWVaeTBNZjVZTW9DTmhKVld2WDVsUm55OGFuLVZpcDliek1aS0RPMEE1aDRZRjJyZHNJ?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1798113600
-    },
-    {
       "title": "Eagles vs. Texans predictions for Week 16 of 2026 NFL season - NBC Sports Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEs3Rnk4YU5VQnFqdGw4aF9QSHlCcW5HZ3BCVzdVV0pXN3YyZ1h2ZDJhcHZESmhhMUZscnd0Tk1FdUJySWdvalFILTdqa2F5QlBjOS1HOG9EQkwyVUNyVHA1UDl0dnFGOVJTLWpUWFlEa2I4UUZUS3lvYjFfaEV5TVhVUmM1N1owZ1lJdTc4NDR6VllyOFpFVFhCclBlWjJ3ZjFiVUZTeHh0WWVzSnVJU3dGVFVnVDdsOVVYSk1sdEZEaFBSbXo4aNIB0AFBVV95cUxNcG8wNmxhYVdpRW9VektFM2cxcm0yVnpsOFMwVWdoWDA1ZzZxaGRSalV3QmpUYlNTTDQ1YjhzQUY2d2V4b2ZqOV9KbnNLdFhwREpKR0JuUUQ2LWxsQ3phZGlhcm9CQURTVzlBZE93SE93dlZIYnFEcWY1bVV6UlRzQWkwRVVGNEJzYmN6X2pUZE52NU5ZcFAtYlFudXFpRFVhQ0lSN1ZYSG9zeEMxRGtCVVJQcWFQaURfMnVqNFF4S0xmYk5COTZUODBxWTN3eXZ3?oc=5",
       "source": "Google News — Eagles",
@@ -377,6 +371,12 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1VvVzhEajFqZlRZNDRrMXZQUkF0TGI2NUkxQ21YQ2RKV0V2NkxVLVotY1FvN0tsWHp3UG45SF82cnM3NUdFTVlSMzBoa2VrWUdZUlNFYWdzTXU5TFMydUxpS1F6ZVRHbEtpT1ZKQzQtaGdxT253UnhodHNYdXBSdnplMWpVajRudXlNQ0huRnkwaFBTRXNBRVZNeVl6YnZrM2Zj?oc=5",
       "source": "Google News — Eagles",
       "published": 1798062223
+    },
+    {
+      "title": "Eagles place Saquon Barkley on IR, ending RB's injury-riddled season - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTGhxLWo2XzF3NmxqMXpGbXBiTUctQWptZUFxd1NhT3hsbDYxbGdWcHNOWnpkZVQ2MmtDYzk0ZFFFVTlBNi1SLXhIWmdkSl9XREEzNjBwZHp1c2locXhkUEhJNXpNTHJtV1hEVHlxLU0xSHhReV9jNlJLUHQ1WUU?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1798061299
     },
     {
       "title": "Eagles finally shut down Saquon Barkley for rest of 2026 season - NBC Sports Philadelphia",
@@ -439,6 +439,12 @@
       "published": 1798027200
     },
     {
+      "title": "Eagles Cap 10-Win Season With Cure Bowl Win - Georgia Southern University Athletics",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenBManlDSTlDeTBaaVhsb1hDaVRZZEpJcGJPeGFoMkxEbFMtOXZoVTdQNWtNNU5aeHYzdU5famlkbUJack9SRzdTWnVsbE1hSFlyc2s1Tl9uNGhPTFJyRHRzVjdTT1cxcENBaXVWYlVfY2VCWWFoZXdkeXpUU25XVUxOYnVMeUJZTUltOUZvV1hJMjA?oc=5",
+      "source": "Google News — Eagles",
+      "published": 1797996090
+    },
+    {
       "title": "Eagles-Texans Christmas Eve tickets in Philadelphia drop below $30 - FOX 29 Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjdraUxpbFlQczYzakFHMFdmdnhReGpmTHEwbUVLLTBuRC1nY2JmRGZZTnlOZk9RRFo5MXg2a0l1NlpjTGpyWnEtbFVUMkVUVHhYcjRyeWRLOFJKaEU2dEh4SURQNWlDUk9ZS0NpYTJrMmFBellnRkhUS3ZRX3FQd2hJeUZ2VkJBMmJuSERHUGRFZ2fSAZgBQVVfeXFMTXJycFFrMkoyRWRUNmYwbV9VZ3k4SS1HcHl4M1Y3c1F6cHIzSFpVUlVGZ2liYnFEUlJfNC1hSFNLelQ2dHhiX0ptWFpNd09jbnU4YzRMVXhpNmdqUC1hSFk1clkwYUZoZi16cVBuOFZ0UDdlYWpHNmtrQi1GWHd4V2Vvcm5PNjc2NHdaT0lLNzQ3aGNyUXhpZDM?oc=5",
       "source": "Google News — Eagles",
@@ -455,12 +461,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeXZwOHNiWE1GNnM3OXJXbzQ0bEhfcGJucjZHX2tsR0RTa25ZSktuSmZjUHdpV0kxQXZ4UlhmWktSQ3RScnJVcVp0THZDZmhRMF93b1hKUTJSdXcwRnNPVUxvSFF0TURET2hCblJnY0dBRF91N0x1eGhBdEdDck9Zbm5XNGNrTlhmdmxWTDFFdkV1R3A5NUx1RnFXZVA2c1ZVR0huMEpUWlYtUm8xY0xwTGVDWktQQWUtSTQ0eWdxLUVjNWw2NU1LOW1VMUPSAdQBQVVfeXFMTjI2SWREWjBxZ2F0b1VhNGNVYVloYUU4cTNSX3ZpeGgzMFRZYkF1a2tjRnl5eXpsVG9oTGh3R0ZtRjdvS0dEU0k2YWQwcmZ1dDBlX3c4YmpMZENYaW56YlZhemxDQm9FSzBlZUhOeWxsNFo4ZW90WG9haTNCYVVSbi1ZX2Vnd2hTcU16OFV0SklZWWd2M1JPdWJWVEdkTVNZOUtHTXlydG8tN1FpTEM2cE5EM096ck5nZ1I0R3NuT01uak1QSW5yczN6OWZ0aWx0WGtydXY?oc=5",
       "source": "Google News — Eagles",
       "published": 1797982905
-    },
-    {
-      "title": "Eagles-49ers game in Week 17 moved out of Sunday Night Football - NBC Sports Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQlNqVUFwX2FhRC1ZRWNBTHdQTFdLeUtfTC1VVldQRTg4UzRCRjQ3V2tZdFdUREZtUHVHNW04YjFDbFlObC1UWHRTang3YlhDbDlUaFBsb0ZwekxKV3hDWlVMNzhGMldlcERvV0JHemRxSWRvaVBuWVF3ZzZHTE1kLXk2ZV9FdmxCUk1tRVdVd2RhbHVTTWV6Q1k5N0g1MzE5MFEwN0tkQWpxQlBFS01kel9FV2JiMjJ4Zzh4N1paTGpJQlo3UEtDQXlsODZQd9IB1gFBVV95cUxPcHpzUzBiZkV5RTlaRnFsLTNKQUV0SGZ3STM1NVRCUnBzN0c3eHA5blBrdXkyTmVtY24ySnF6N3pvU09teC02WUxXdC1kbU90TFdiTXJjX2lvQTZhaXhKcGtXQTBiclpZR3UzdzlpQTc3VkZORTg2SGN2U25CaERwYmE0N1JIcmFWLWlUbV9TRFFBb0hLVlhsdmdSbkthQkRvM2ZNcmxwSjYwOHE5YkxncGpOZTU0ZHRscDNnNE9WSVpZa2RRdFY0MENVWndad09EckNyakFR?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797956004
     },
     {
       "title": "Eagles to start McKee at QB vs. Texans with Milton injured - ESPN",
@@ -487,12 +487,6 @@
       "published": 1797865954
     },
     {
-      "title": "Updating Eagles' 2027 draft pick after loss to Seahawks - NBC Sports Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1o5VTVVbnN1LXFnenhSajF0QXRHSTlHMzJBejJ2N1o2WFJRYlFReFFheEVZLVFNMFNQeXpMaWJxdUtCaTVzcXBTZUd2TjgyUHpwT0hSYzdmM1Q0X2s1YktjaXVQa0JEMk5KN2dFTGlJTl9qd05yT2dHZFhPRUhBTWx4cHNld3JoUFo0ZUk1WWhfRHJfbGlVakF4Ylc4bG1WdjJycDF1RmsxR1lOSGR6dVp5eHNiMUVFOFZ0dlB1RTB6UdIBygFBVV95cUxPbEJuMzB3eFdVQ0kwYTgtdTE5ellxckdFaVpmWmFlZjBvbHJfb0pDOFJ1MFRjMnNueVo4aVFaOHpkUzFGZVhKdTFKZmNIdVZnTlIzb1ZKU3E1X2RNUjF1VjJmaTcxQzJRTFUycEhnR0hVSWhMQWVqZG5MOG1xZXNNeWRlLTE2R2JEblJQbURqa2RWc1R3ZkNMOExFSzVfSkZ6NDJxT1VWeHJicXZxZ2pCRlFkQnlaQXhndkhXSHJ3OVhnLXVyLUowRG9n?oc=5",
-      "source": "Google News — Eagles",
-      "published": 1797840000
-    },
-    {
       "title": "Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car - Fox News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVlloeGtjS2Q4aE1iaXY3V0VMWWl2TGJ3eHJ3RE9JaF9IR193RUUtd0puWEVieVk1WDJxMnJSVTNmTVJvQlhuOGRZNlpOaFEzcXRkeGVIV2Q5NTVXQWZZQ1NuZmZ5QXR1eWpqeXBBalVQVVBNanN1Um5FbTMwdjZ0QXQyRkJ3bmVwTEMxcHNjSHo2MDVsaTQ0dVZSZi0xVlZXZlkzLW5ZN0dXU3ly?oc=5",
       "source": "Google News — Eagles",
@@ -505,7 +499,7 @@
       "published": 1797753600
     },
     {
-      "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19 - Seahawks.com",
+      "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19 - Seattle Seahawks",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQzhxV0RqMjVNc3pYdVVwYlUxUmw5Ym0yX1YwaDJJalBpYm9leUt5ZGdndVMza1hOVFVibG54SFhUaURaakdZNl9naWNkdjV1Vl9mVWt5OHBzMUtFSlpRNWZsa3pZS21mQWpuUDR1YkZ1anoyejVTSjNVcUVlZjIxdEdUS0NrNnhnT19laE5kRWZjRG5LeVA1UENGSEs5ZDFLclFNUG5wMWRCT1BUUF85NGNqNG8?oc=5",
       "source": "Google News — Eagles",
       "published": 1797667200
@@ -535,7 +529,7 @@
       "published": 1797667200
     },
     {
-      "title": "Week 15 Injury Report: Seahawks at Eagles - Seahawks.com",
+      "title": "Week 15 Injury Report: Seahawks at Eagles - Seattle Seahawks",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KWmVIbTZCcUtXSkRfX05GYzZ4ZmRJazFnRk9RNHBNM2ZrS25sMjcwV2tGWG43TVZ2dm1meDFDSFJ2UlE3U2JYWkQwLVRoRnZvQUZwMUFzTFZ0V2xzTkZ5blBmeUlIUVRjZVJvTzRjZUJZWG0xeUg2Rk13?oc=5",
       "source": "Google News — Eagles",
       "published": 1797494400
